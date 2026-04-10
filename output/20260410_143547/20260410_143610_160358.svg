@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071a3a"/>
+      <stop offset="55%" stop-color="#1f4f8f"/>
+      <stop offset="100%" stop-color="#79b9f2"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bfc7d3"/>
+      <stop offset="35%" stop-color="#f2f5fa"/>
+      <stop offset="70%" stop-color="#9aa6b6"/>
+      <stop offset="100%" stop-color="#e7edf5"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2a8"/>
+      <stop offset="45%" stop-color="#ffb236"/>
+      <stop offset="100%" stop-color="#ff5a1f"/>
+    </linearGradient>
+    <linearGradient id="tigerFur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef4fb"/>
+    </linearGradient>
+    <style>
+      .ol{stroke:#1b2430;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .stripe{stroke:#a8b4c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+      .blueStripe{stroke:#b8d7f2;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)"/>
+
+  <!-- distant stars -->
+  <g fill="#e9f4ff" opacity="0.8">
+    <circle cx="42" cy="58" r="2"/>
+    <circle cx="101" cy="34" r="1.5"/>
+    <circle cx="415" cy="72" r="2"/>
+    <circle cx="468" cy="118" r="1.8"/>
+    <circle cx="332" cy="44" r="1.5"/>
+    <circle cx="219" cy="90" r="1.5"/>
+  </g>
+
+  <!-- rocket -->
+  <g transform="translate(0,10)">
+    <path d="M250 138 C286 176 307 245 309 317 C310 360 307 392 301 421
+             C286 444 226 444 211 421 C205 392 202 360 203 317
+             C205 245 226 176 262 138 Z" fill="url(#metal)" class="ol"/>
+    <path d="M250 148 C276 179 291 240 293 316 C294 356 291 388 286 414
+             C278 432 234 432 226 414 C221 388 218 356 219 316
+             C221 240 236 179 262 148 Z" fill="#dfe6ef" opacity="0.45"/>
+    <path d="M262 118 L289 152 L235 152 Z" fill="#d92a27" class="ol"/>
+    <path d="M232 420 L189 455 L238 441 Z" fill="#1842a8" class="ol"/>
+    <path d="M292 420 L322 455 L273 441 Z" fill="#1842a8" class="ol"/>
+    <path d="M243 420 L215 468 L246 447 Z" fill="#234db7" class="ol"/>
+    <path d="M281 420 L297 468 L266 447 Z" fill="#234db7" class="ol"/>
+    <ellipse cx="262" cy="282" rx="22" ry="31" fill="#8fc3ea" class="ol"/>
+    <ellipse cx="262" cy="282" rx="12" ry="20" fill="#dff4ff" opacity="0.7"/>
+    <path d="M262 440 C268 455 276 473 285 490 C269 495 255 495 239 490 C248 473 256 455 262 440 Z" fill="url(#flame)" class="ol"/>
+    <path d="M262 452 C266 462 271 474 276 484" stroke="#fff6c4" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8"/>
+  </g>
+
+  <!-- tiger -->
+  <g transform="translate(0,0)">
+    <!-- tail -->
+    <path d="M350 256 C390 264 407 291 396 313 C387 330 364 334 344 326" fill="none" class="ol"/>
+    <path d="M345 257 C384 267 396 290 388 305" class="stripe"/>
+    <!-- body -->
+    <path d="M161 282 C168 244 198 215 238 214 C277 212 313 232 331 261
+             C348 290 346 330 326 353 C304 379 263 390 224 381
+             C191 374 166 348 161 319 C159 307 159 294 161 282 Z"
+          fill="url(#tigerFur)" class="ol"/>
+    <!-- chest -->
+    <path d="M192 291 C206 266 229 252 255 252 C281 252 301 266 312 289
+             C296 317 270 335 241 336 C216 336 199 320 192 291 Z"
+          fill="#fbfdff" opacity="0.9" class="ol"/>
+    <!-- head -->
+    <path d="M163 263 C164 236 184 214 212 209 C239 204 265 216 276 239
+             C285 257 282 279 268 295 C252 314 223 320 197 312
+             C177 306 163 288 163 263 Z"
+          fill="url(#tigerFur)" class="ol"/>
+    <!-- ears -->
+    <path d="M185 220 L176 200 L197 206 Z" fill="#ffffff" class="ol"/>
+    <path d="M248 224 L256 203 L233 209 Z" fill="#ffffff" class="ol"/>
+    <path d="M184 219 L181 208 L193 211 Z" fill="#f2cdd4" opacity="0.6"/>
+    <path d="M247 223 L251 212 L238 214 Z" fill="#f2cdd4" opacity="0.6"/>
+    <!-- face stripes -->
+    <path d="M188 235 C198 228 206 227 214 231" class="stripe"/>
+    <path d="M221 226 C232 229 240 235 245 244" class="blueStripe"/>
+    <path d="M177 255 C188 252 196 252 205 257" class="stripe"/>
+    <path d="M224 253 C233 252 242 255 249 261" class="stripe"/>
+    <!-- eyes -->
+    <ellipse cx="202" cy="263" rx="7" ry="5" fill="#78d9ff" class="ol"/>
+    <ellipse cx="236" cy="266" rx="7" ry="5" fill="#78d9ff" class="ol"/>
+    <circle cx="203" cy="263" r="2" fill="#0a1b2c"/>
+    <circle cx="236" cy="266" r="2" fill="#0a1b2c"/>
+    <!-- nose and mouth -->
+    <path d="M215 276 C222 272 229 272 236 276 C231 282 220 283 215 276 Z" fill="#c69aaa" class="ol"/>
+    <path d="M224 281 C221 287 214 291 208 292" class="ol" fill="none"/>
+    <path d="M226 281 C229 287 236 291 242 292" class="ol" fill="none"/>
+    <!-- whiskers -->
+    <path d="M197 279 L158 274" class="ol" fill="none"/>
+    <path d="M197 284 L157 288" class="ol" fill="none"/>
+    <path d="M198 289 L162 302" class="ol" fill="none"/>
+    <path d="M246 279 L286 273" class="ol" fill="none"/>
+    <path d="M246 284 L286 288" class="ol" fill="none"/>
+    <path d="M245 289 L281 302" class="ol" fill="none"/>
+
+    <!-- front legs gripping nose cone -->
+    <path d="M197 305 C188 319 184 336 187 350 C190 363 201 368 210 362
+             C215 346 216 330 212 309 Z" fill="url(#tigerFur)" class="ol"/>
+    <path d="M230 309 C223 323 221 339 224 353 C228 365 239 370 247 363
+             C252 346 252 331 248 312 Z" fill="url(#tigerFur)" class="ol"/>
+    <path d="M188 348 C194 343 200 341 207 341" class="ol" fill="none"/>
+    <path d="M226 351 C232 346 238 344 245 344" class="ol" fill="none"/>
+    <path d="M193 319 C199 316 205 316 210 318" class="stripe"/>
+    <path d="M228 322 C234 319 240 319 246 321" class="stripe"/>
+
+    <!-- hind legs -->
+    <path d="M274 319 C288 320 301 330 307 344 C313 359 309 374 297 380
+             C285 385 270 379 263 367 C258 357 259 345 265 336
+             C269 329 271 323 274 319 Z" fill="url(#tigerFur)" class="ol"/>
+    <path d="M304 328 C319 331 333 342 336 356 C339 371 331 384 318 388
+             C306 392 292 386 285 375 C281 366 282 355 288 346
+             C293 338 299 332 304 328 Z" fill="url(#tigerFur)" class="ol"/>
+
+    <!-- paws on nose cone -->
+    <path d="M193 345 C201 346 208 350 212 357 C204 362 194 362 187 357 C187 351 189 347 193 345 Z" fill="#ffffff" class="ol"/>
+    <path d="M229 348 C237 349 244 353 247 360 C240 365 230 365 223 360 C223 354 225 350 229 348 Z" fill="#ffffff" class="ol"/>
+
+    <!-- stripes and frosty markings -->
+    <path d="M182 258 C192 252 201 250 210 251" class="stripe"/>
+    <path d="M206 235 C214 241 219 248 221 257" class="stripe"/>
+    <path d="M233 236 C242 242 247 250 249 259" class="stripe"/>
+    <path d="M179 293 C193 288 206 288 219 293" class="stripe"/>
+    <path d="M216 309 C229 304 241 304 252 309" class="stripe"/>
+    <path d="M248 286 C259 291 270 299 280 311" class="stripe"/>
+    <path d="M276 268 C286 275 294 284 299 294" class="stripe"/>
+    <path d="M295 277 C304 286 310 297 312 310" class="stripe"/>
+
+    <!-- snowflake highlights -->
+    <g stroke="#dff6ff" stroke-width="1.5" opacity="0.9">
+      <path d="M214 228 l0 8 M210 232 l8 0 M212 229 l6 6 M218 229 l-6 6"/>
+      <path d="M256 259 l0 7 M252 262 l8 0 M254 260 l6 6 M260 260 l-6 6"/>
+      <path d="M186 304 l0 7 M182 307 l8 0 M184 305 l6 6 M190 305 l-6 6"/>
+      <path d="M294 307 l0 7 M290 310 l8 0 M292 308 l6 6 M298 308 l-6 6"/>
+      <path d="M235 344 l0 7 M231 347 l8 0 M233 345 l6 6 M239 345 l-6 6"/>
+    </g>
+
+    <!-- outline accents -->
+    <path d="M165 272 C184 272 203 266 218 255 C232 246 245 244 261 246" class="ol" fill="none" opacity="0.55"/>
+    <path d="M182 331 C206 349 242 357 276 351 C296 347 313 337 323 321" class="ol" fill="none" opacity="0.35"/>
+  </g>
+</svg>

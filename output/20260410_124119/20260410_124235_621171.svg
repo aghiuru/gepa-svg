@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#f7f6ee"/>
+  <g stroke="#1f1f1f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- motion arcs -->
+    <path d="M176 190c34-42 88-63 136-57" fill="none"/>
+    <path d="M329 157c35 16 61 44 75 80" fill="none"/>
+    <path d="M131 286c18 40 49 69 89 86" fill="none"/>
+    <path d="M367 306c-17 37-48 64-89 81" fill="none"/>
+    <path d="M250 123c8-14 18-21 31-24" fill="none"/>
+    <path d="M153 246c-14 4-24 12-31 24" fill="none"/>
+    <path d="M360 246c14 4 24 12 31 24" fill="none"/>
+
+    <!-- fish left -->
+    <g transform="translate(150 214) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="34" ry="18" fill="#f7a7b7"/>
+      <polygon points="-34,0 -58,-14 -58,14" fill="#f3c07a"/>
+      <circle cx="10" cy="-3" r="3.5" fill="#1f1f1f" stroke="none"/>
+      <path d="M-4 -8c5 4 10 4 16 0" fill="none"/>
+      <path d="M-43 -24c6 8 8 16 6 28" fill="none"/>
+    </g>
+
+    <!-- fish top -->
+    <g transform="translate(256 125) rotate(6)">
+      <ellipse cx="0" cy="0" rx="37" ry="19" fill="#a8d8ea"/>
+      <polygon points="-37,0 -62,-15 -62,15" fill="#ffd69a"/>
+      <circle cx="11" cy="-3" r="3.5" fill="#1f1f1f" stroke="none"/>
+      <path d="M-2 -8c5 4 10 4 16 0" fill="none"/>
+      <path d="M-47 -24c7 9 9 17 7 30" fill="none"/>
+    </g>
+
+    <!-- fish right -->
+    <g transform="translate(362 214) rotate(18)">
+      <ellipse cx="0" cy="0" rx="34" ry="18" fill="#b8e3a6"/>
+      <polygon points="34,0 58,-14 58,14" fill="#ffd69a"/>
+      <circle cx="-10" cy="-3" r="3.5" fill="#1f1f1f" stroke="none"/>
+      <path d="M4 -8c-5 4-10 4-16 0" fill="none"/>
+      <path d="M43 -24c-6 8-8 16-6 28" fill="none"/>
+    </g>
+
+    <!-- cat body -->
+    <g>
+      <ellipse cx="256" cy="318" rx="88" ry="104" fill="#f6c7a8"/>
+      <!-- tail -->
+      <path d="M326 363c28 9 40 34 28 55-10 16-28 20-41 11" fill="none"/>
+      <path d="M313 375c20 7 29 24 21 38-6 10-17 13-27 8" fill="none"/>
+
+      <!-- head -->
+      <circle cx="256" cy="188" r="78" fill="#f6c7a8"/>
+      <!-- ears -->
+      <path d="M201 134l-20-38 46 19" fill="#f6c7a8"/>
+      <path d="M311 134l20-38-46 19" fill="#f6c7a8"/>
+      <path d="M205 137l-11-21 26 11" fill="#f3a8bc" stroke="none"/>
+      <path d="M307 137l11-21-26 11" fill="#f3a8bc" stroke="none"/>
+
+      <!-- face -->
+      <circle cx="229" cy="183" r="11" fill="#ffffff"/>
+      <circle cx="283" cy="183" r="11" fill="#ffffff"/>
+      <circle cx="232" cy="185" r="4.5" fill="#1f1f1f" stroke="none"/>
+      <circle cx="286" cy="185" r="4.5" fill="#1f1f1f" stroke="none"/>
+      <path d="M251 196l5 5 5-5" fill="none"/>
+      <path d="M238 208c9 7 27 7 36 0" fill="none"/>
+      <path d="M226 199c-10 2-18 7-24 14" fill="none"/>
+      <path d="M286 199c10 2 18 7 24 14" fill="none"/>
+
+      <!-- front legs/paws up -->
+      <path d="M208 271c-18 18-28 39-26 61 1 11 10 18 22 18 13 0 22-9 23-22 1-17 5-34 17-49" fill="#f6c7a8"/>
+      <path d="M304 271c18 18 28 39 26 61-1 11-10 18-22 18-13 0-22-9-23-22-1-17-5-34-17-49" fill="#f6c7a8"/>
+      <path d="M197 323c13-4 23-2 31 5" fill="none"/>
+      <path d="M315 323c-13-4-23-2-31 5" fill="none"/>
+
+      <!-- hind legs -->
+      <path d="M214 391c-8 25-4 54 16 68" fill="#f6c7a8"/>
+      <path d="M298 391c8 25 4 54-16 68" fill="#f6c7a8"/>
+
+      <!-- chest patch -->
+      <path d="M239 285c10 14 24 18 34 0 8 16 8 32 0 48-11 16-23 16-34 0-8-16-8-32 0-48z" fill="#f1b892"/>
+    </g>
+
+    <!-- extra juggling motion lines near paws -->
+    <path d="M176 287c18-8 34-6 48 7" fill="none"/>
+    <path d="M336 287c-18-8-34-6-48 7" fill="none"/>
+    <path d="M238 150c10-6 22-7 34-3" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe8ff"/>
+      <stop offset="100%" stop-color="#eef9ff"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ccf72"/>
+      <stop offset="100%" stop-color="#5fb65c"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2f3b4a"/>
+      <stop offset="100%" stop-color="#4c5c70"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222a35"/>
+      <stop offset="100%" stop-color="#5c6a7c"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f1ec"/>
+      <stop offset="100%" stop-color="#c8c2b8"/>
+    </linearGradient>
+    <style>
+      .ol{stroke:#1b1b1b;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .soft{stroke:#1b1b1b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <path d="M0 360 C70 345, 120 340, 180 350 C250 362, 320 370, 512 348 L512 512 L0 512 Z" fill="url(#grass)"/>
+  <path d="M0 374 C110 362, 220 365, 512 360" fill="none" class="soft" opacity=".35"/>
+  <path d="M0 392 C110 384, 226 386, 512 383" fill="none" class="soft" opacity=".2"/>
+
+  <ellipse cx="266" cy="392" rx="118" ry="18" fill="#000" opacity=".12"/>
+  <path d="M165 384 C215 372, 295 372, 352 386" fill="none" class="ol" opacity=".25"/>
+  <path d="M178 376 C218 366, 292 365, 340 377" fill="none" class="soft" opacity=".25"/>
+
+  <!-- motion lines -->
+  <path d="M84 248 h46" class="ol" fill="none"/>
+  <path d="M90 274 h34" class="ol" fill="none"/>
+  <path d="M356 214 h42" class="ol" fill="none"/>
+  <path d="M366 240 h30" class="ol" fill="none"/>
+
+  <!-- scooter -->
+  <g transform="translate(0,0) rotate(-10 262 322)">
+    <!-- wheels -->
+    <circle cx="189" cy="387" r="28" fill="#2b2f36" class="ol"/>
+    <circle cx="189" cy="387" r="12" fill="#cfd5db" class="soft"/>
+    <circle cx="344" cy="370" r="28" fill="#2b2f36" class="ol"/>
+    <circle cx="344" cy="370" r="12" fill="#cfd5db" class="soft"/>
+
+    <!-- stem and handlebars -->
+    <path d="M327 366 L278 246" fill="none" class="ol"/>
+    <path d="M281 246 L349 246" fill="none" class="ol"/>
+    <path d="M281 246 L262 246" fill="none" class="ol"/>
+    <path d="M315 246 C316 228, 318 212, 327 196" fill="none" class="soft" opacity=".65"/>
+
+    <!-- display -->
+    <rect x="306" y="226" width="28" height="18" rx="4" fill="#1f2a33" class="soft"/>
+    <rect x="310" y="230" width="20" height="7" rx="2" fill="#5dd6ff"/>
+
+    <!-- deck -->
+    <rect x="166" y="353" width="160" height="18" rx="9" fill="url(#deck)" class="ol"/>
+    <rect x="178" y="347" width="46" height="8" rx="4" fill="#7a8796" opacity=".65"/>
+    <path d="M176 362 H304" stroke="#8ee3ff" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    <path d="M188 368 H290" stroke="#000" stroke-width="2" stroke-linecap="round" opacity=".15"/>
+
+    <!-- scooter details -->
+    <path d="M326 368 L344 370" class="soft" fill="none" opacity=".65"/>
+    <path d="M207 366 L207 379" class="soft" fill="none" opacity=".35"/>
+    <path d="M260 366 L260 379" class="soft" fill="none" opacity=".35"/>
+  </g>
+
+  <!-- opossum -->
+  <g transform="translate(0,0) rotate(-10 252 250)">
+    <!-- tail -->
+    <path d="M221 314
+             C182 334, 168 356, 175 378
+             C181 397, 204 401, 224 394
+             C240 389, 248 376, 244 363
+             C240 349, 226 345, 215 347"
+          fill="none" stroke="#d7d0c7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M221 314
+             C182 334, 168 356, 175 378
+             C181 397, 204 401, 224 394"
+          fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+
+    <!-- body -->
+    <ellipse cx="256" cy="286" rx="58" ry="72" fill="url(#fur)" class="ol"/>
+    <ellipse cx="256" cy="306" rx="36" ry="46" fill="#ece8e1" opacity=".8"/>
+
+    <!-- legs/paws on deck -->
+    <path d="M238 344 C228 360, 219 368, 206 371" fill="none" class="ol"/>
+    <path d="M276 344 C287 358, 298 367, 310 369" fill="none" class="ol"/>
+    <path d="M202 371 C196 378, 191 382, 184 385" fill="none" class="soft"/>
+    <path d="M312 369 C320 374, 327 378, 334 381" fill="none" class="soft"/>
+
+    <!-- arms/paws to handlebars -->
+    <path d="M223 268 C196 252, 182 232, 176 210" fill="none" class="ol"/>
+    <path d="M289 266 C314 248, 333 231, 344 214" fill="none" class="ol"/>
+    <circle cx="176" cy="210" r="10" fill="#f0eee8" class="soft"/>
+    <circle cx="344" cy="214" r="10" fill="#f0eee8" class="soft"/>
+
+    <!-- head -->
+    <ellipse cx="256" cy="196" rx="54" ry="46" fill="url(#fur)" class="ol"/>
+    <!-- ears -->
+    <ellipse cx="219" cy="159" rx="16" ry="21" fill="#d6b0b8" class="ol"/>
+    <ellipse cx="292" cy="158" rx="16" ry="21" fill="#d6b0b8" class="ol"/>
+    <ellipse cx="220" cy="162" rx="8" ry="11" fill="#f2c1cc" opacity=".8"/>
+    <ellipse cx="293" cy="161" rx="8" ry="11" fill="#f2c1cc" opacity=".8"/>
+
+    <!-- snout -->
+    <path d="M236 205
+             C221 207, 211 217, 209 228
+             C207 239, 215 246, 230 246
+             C248 246, 267 238, 278 228
+             C286 220, 286 210, 277 206
+             C264 200, 250 201, 236 205 Z"
+          fill="#e9dfd7" class="ol"/>
+    <path d="M232 224 C240 219, 251 219, 260 224" fill="none" class="soft"/>
+    <ellipse cx="246" cy="226" rx="4.5" ry="3.8" fill="#1b1b1b"/>
+    <circle cx="243" cy="224" r="1.2" fill="#fff"/>
+
+    <!-- face -->
+    <circle cx="238" cy="194" r="6.5" fill="#111"/>
+    <circle cx="274" cy="194" r="6.5" fill="#111"/>
+    <circle cx="236" cy="192" r="1.6" fill="#fff"/>
+    <circle cx="272" cy="192" r="1.6" fill="#fff"/>
+    <path d="M249 209 C255 211, 260 211, 266 209" fill="none" class="soft"/>
+    <path d="M235 214 C228 214, 223 217, 219 221" fill="none" class="soft" opacity=".55"/>
+    <path d="M277 214 C284 214, 289 217, 293 221" fill="none" class="soft" opacity=".55"/>
+
+    <!-- whiskers -->
+    <path d="M208 227 L187 223" class="soft" fill="none"/>
+    <path d="M209 234 L186 236" class="soft" fill="none"/>
+    <path d="M304 228 L325 223" class="soft" fill="none"/>
+    <path d="M303 235 L326 236" class="soft" fill="none"/>
+
+    <!-- torso fur patch -->
+    <path d="M238 266 C248 258, 266 258, 276 267" fill="none" class="soft" opacity=".35"/>
+    <path d="M237 286 C248 279, 265 279, 277 287" fill="none" class="soft" opacity=".35"/>
+  </g>
+</svg>

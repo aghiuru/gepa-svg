@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5fbff"/>
+      <stop offset="100%" stop-color="#e9f4ff"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9e3cf"/>
+      <stop offset="100%" stop-color="#c7d4bc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#6f7f6a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)"/>
+
+  <!-- Background hills -->
+  <path d="M0 330 C70 292, 126 300, 190 326 C250 350, 314 358, 382 330 C438 307, 478 307, 512 320 L512 512 L0 512 Z" fill="#d9ead3"/>
+  <path d="M0 352 C84 318, 145 325, 212 351 C276 376, 339 380, 409 351 C450 333, 485 332, 512 339 L512 512 L0 512 Z" fill="#c7ddbf"/>
+
+  <!-- Trees -->
+  <g opacity="0.95">
+    <g transform="translate(52 250)">
+      <rect x="20" y="86" width="12" height="42" rx="5" fill="#8a6a4e"/>
+      <circle cx="26" cy="74" r="24" fill="#6bb36a"/>
+      <circle cx="10" cy="84" r="16" fill="#7cc776"/>
+      <circle cx="42" cy="84" r="16" fill="#7cc776"/>
+    </g>
+    <g transform="translate(402 240)">
+      <rect x="20" y="96" width="12" height="40" rx="5" fill="#8a6a4e"/>
+      <circle cx="26" cy="84" r="24" fill="#6bb36a"/>
+      <circle cx="10" cy="94" r="16" fill="#7cc776"/>
+      <circle cx="42" cy="94" r="16" fill="#7cc776"/>
+    </g>
+  </g>
+
+  <!-- Park path -->
+  <path d="M86 412 C152 384, 226 378, 304 388 C360 396, 418 414, 512 450 L512 512 L0 512 L0 448 C26 438, 54 426, 86 412 Z" fill="url(#path)"/>
+  <path d="M118 414 C176 390, 240 386, 306 394 C360 400, 416 416, 470 438" fill="none" stroke="#b1bda8" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Scooter shadow -->
+  <ellipse cx="278" cy="392" rx="126" ry="20" fill="#6d7c68" opacity="0.18"/>
+
+  <!-- Scooter -->
+  <g filter="url(#shadow)" stroke="#263238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- handlebar stem -->
+    <path d="M292 150 L304 286" fill="none"/>
+    <!-- handlebar -->
+    <path d="M272 151 H328" fill="none"/>
+    <path d="M272 151 C262 150, 257 144, 256 138" fill="none"/>
+    <path d="M328 151 C338 150, 343 144, 344 138" fill="none"/>
+    <!-- grips -->
+    <rect x="248" y="132" width="18" height="14" rx="6" fill="#4f7fdb" stroke="none"/>
+    <rect x="326" y="132" width="18" height="14" rx="6" fill="#4f7fdb" stroke="none"/>
+    <!-- stem -->
+    <path d="M303 286 L334 286" fill="none"/>
+    <path d="M334 286 L384 338" fill="none"/>
+    <!-- deck -->
+    <path d="M214 328 H356" fill="none"/>
+    <rect x="217" y="318" width="136" height="18" rx="9" fill="#4f7fdb"/>
+    <rect x="228" y="321" width="112" height="6" rx="3" fill="#8bc6ff" stroke="none" opacity="0.75"/>
+    <!-- support -->
+    <path d="M304 286 L276 328" fill="none"/>
+    <!-- wheels -->
+    <circle cx="203" cy="370" r="34" fill="#ffffff"/>
+    <circle cx="203" cy="370" r="34" fill="none"/>
+    <circle cx="203" cy="370" r="18" fill="#cfd6de"/>
+    <circle cx="380" cy="370" r="34" fill="#ffffff"/>
+    <circle cx="380" cy="370" r="34" fill="none"/>
+    <circle cx="380" cy="370" r="18" fill="#cfd6de"/>
+    <!-- wheel hubs -->
+    <circle cx="203" cy="370" r="6" fill="#263238" stroke="none"/>
+    <circle cx="380" cy="370" r="6" fill="#263238" stroke="none"/>
+    <!-- subtle motion line -->
+    <path d="M170 308 C146 320, 137 335, 130 352" fill="none" stroke="#8fc3ff" opacity="0.6"/>
+  </g>
+
+  <!-- Opossum -->
+  <g transform="translate(0 0)" filter="url(#shadow)" stroke="#263238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M304 238
+             C356 246, 383 274, 382 314
+             C381 346, 361 368, 336 374
+             C311 380, 301 360, 317 348
+             C333 336, 350 336, 354 319
+             C358 302, 346 286, 328 275
+             C311 264, 291 260, 274 262" fill="none"/>
+    <path d="M303 238
+             C356 246, 383 274, 382 314
+             C381 346, 361 368, 336 374
+             C311 380, 301 360, 317 348
+             C333 336, 350 336, 354 319
+             C358 302, 346 286, 328 275
+             C311 264, 291 260, 274 262" fill="none" stroke="#c9c9cf" stroke-width="12"/>
+    <path d="M353 306 C362 316, 363 329, 357 339" fill="none" stroke="#e6e6eb" stroke-width="5" opacity="0.8"/>
+
+    <!-- body -->
+    <ellipse cx="280" cy="252" rx="64" ry="78" fill="#cfd0d5"/>
+    <ellipse cx="282" cy="267" rx="44" ry="50" fill="#d9d9de" stroke="none"/>
+
+    <!-- head -->
+    <ellipse cx="270" cy="170" rx="54" ry="48" fill="#d6d7dc"/>
+    <ellipse cx="270" cy="176" rx="36" ry="30" fill="#f7f7f8" stroke="none"/>
+
+    <!-- ears -->
+    <ellipse cx="236" cy="132" rx="14" ry="20" fill="#d6d7dc"/>
+    <ellipse cx="304" cy="132" rx="14" ry="20" fill="#d6d7dc"/>
+    <ellipse cx="236" cy="137" rx="7" ry="11" fill="#f0c0cb" stroke="none"/>
+    <ellipse cx="304" cy="137" rx="7" ry="11" fill="#f0c0cb" stroke="none"/>
+
+    <!-- face -->
+    <circle cx="252" cy="170" r="7" fill="#263238" stroke="none"/>
+    <circle cx="288" cy="170" r="7" fill="#263238" stroke="none"/>
+    <circle cx="254" cy="168" r="2" fill="#ffffff" stroke="none"/>
+    <circle cx="290" cy="168" r="2" fill="#ffffff" stroke="none"/>
+    <ellipse cx="270" cy="191" rx="12" ry="9" fill="#ff9bb0"/>
+    <path d="M270 199 C264 204, 258 205, 253 203" fill="none"/>
+    <path d="M270 199 C276 204, 282 205, 287 203" fill="none"/>
+
+    <!-- arms -->
+    <path d="M227 235 C206 244, 195 260, 188 276" fill="none"/>
+    <path d="M333 236 C350 248, 358 264, 364 280" fill="none"/>
+    <path d="M228 236 C206 244, 195 260, 188 276" fill="none" stroke="#d8d8dd" stroke-width="11"/>
+    <path d="M333 236 C350 248, 358 264, 364 280" fill="none" stroke="#d8d8dd" stroke-width="11"/>
+
+    <!-- hands on handlebars -->
+    <circle cx="188" cy="276" r="9" fill="#f7f7f8"/>
+    <circle cx="364" cy="280" r="9" fill="#f7f7f8"/>
+
+    <!-- legs -->
+    <path d="M255 317 C247 342, 240 354, 225 365" fill="none"/>
+    <path d="M300 317 C308 342, 315 354, 330 365" fill="none"/>
+    <path d="M255 317 C247 342, 240 354, 225 365" fill="none" stroke="#d8d8dd" stroke-width="11"/>
+    <path d="M300 317 C308 342, 315 354, 330 365" fill="none" stroke="#d8d8dd" stroke-width="11"/>
+
+    <!-- feet -->
+    <path d="M215 366 h24" fill="none"/>
+    <path d="M322 366 h24" fill="none"/>
+    <path d="M215 366 h24" fill="none" stroke="#6d88d8" stroke-width="10"/>
+    <path d="M322 366 h24" fill="none" stroke="#6d88d8" stroke-width="10"/>
+
+    <!-- torso accent -->
+    <path d="M249 223 C262 214, 289 214, 302 223" fill="none" stroke="#eff0f2" stroke-width="8" opacity="0.8"/>
+  </g>
+
+  <!-- subtle foreground grass -->
+  <g opacity="0.8">
+    <path d="M30 438 C40 430, 48 430, 58 438" fill="none" stroke="#8bbf79" stroke-width="4" stroke-linecap="round"/>
+    <path d="M442 430 C452 422, 460 422, 470 430" fill="none" stroke="#8bbf79" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

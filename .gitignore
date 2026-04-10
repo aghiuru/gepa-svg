@@ -8,6 +8,6 @@ venv/
 dist/
 build/
 *.egg-info/
-output/
+# output/ is tracked for example runs
 .vscode/
 .idea/

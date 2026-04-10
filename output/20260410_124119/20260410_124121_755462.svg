@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#f7fbff"/>
+  <g stroke="#2f2f2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- juggling fish path guides -->
+    <path d="M175 315 C135 250, 150 170, 220 140" fill="none" stroke="#d7e7ff" stroke-width="6" stroke-dasharray="10 10"/>
+    <path d="M220 140 C300 105, 365 155, 345 250" fill="none" stroke="#d7e7ff" stroke-width="6" stroke-dasharray="10 10"/>
+    <path d="M345 250 C330 345, 250 370, 175 315" fill="none" stroke="#d7e7ff" stroke-width="6" stroke-dasharray="10 10"/>
+
+    <!-- fish above head -->
+    <g transform="translate(256 122) rotate(-8)">
+      <ellipse cx="0" cy="0" rx="26" ry="15" fill="#ff8f6b"/>
+      <polygon points="25,0 46,-14 46,14" fill="#ff8f6b"/>
+      <circle cx="-8" cy="-3" r="2.5" fill="#2f2f2f" stroke="none"/>
+      <path d="M-2 6 Q 6 10 13 5" fill="none"/>
+      <path d="M-12 -8 L-3 -16" fill="none" stroke="#ffd2c4"/>
+      <path d="M-18 0 L-9 -9" fill="none" stroke="#ffd2c4"/>
+    </g>
+
+    <!-- left fish near paw -->
+    <g transform="translate(164 303) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="24" ry="14" fill="#ffcf5c"/>
+      <polygon points="-24,0 -44,-13 -44,13" fill="#ffcf5c"/>
+      <circle cx="8" cy="-2" r="2.5" fill="#2f2f2f" stroke="none"/>
+      <path d="M-4 6 Q 4 10 11 5" fill="none"/>
+      <path d="M-10 -8 L0 -16" fill="none" stroke="#ffeaa6"/>
+      <path d="M-16 2 L-8 -7" fill="none" stroke="#ffeaa6"/>
+    </g>
+
+    <!-- right fish near paw -->
+    <g transform="translate(348 302) rotate(18)">
+      <ellipse cx="0" cy="0" rx="24" ry="14" fill="#7ed957"/>
+      <polygon points="24,0 44,-13 44,13" fill="#7ed957"/>
+      <circle cx="-8" cy="-2" r="2.5" fill="#2f2f2f" stroke="none"/>
+      <path d="M-2 6 Q 6 10 13 5" fill="none"/>
+      <path d="M-10 -8 L0 -16" fill="none" stroke="#d7f7b6"/>
+      <path d="M-16 2 L-8 -7" fill="none" stroke="#d7f7b6"/>
+    </g>
+
+    <!-- cat body -->
+    <ellipse cx="256" cy="310" rx="90" ry="110" fill="#ffcf7d"/>
+    <ellipse cx="256" cy="320" rx="58" ry="75" fill="#fff7ea"/>
+
+    <!-- legs -->
+    <path d="M220 392 C208 440, 209 462, 222 480" fill="none"/>
+    <path d="M292 392 C304 440, 303 462, 290 480" fill="none"/>
+    <path d="M214 478 C224 486, 235 486, 246 478" fill="none"/>
+    <path d="M266 478 C277 486, 288 486, 298 478" fill="none"/>
+
+    <!-- tail -->
+    <path d="M343 337 C394 350, 396 418, 347 422" fill="none" stroke="#ffcf7d" stroke-width="16"/>
+    <path d="M343 337 C394 350, 396 418, 347 422" fill="none"/>
+
+    <!-- arms -->
+    <path d="M189 286 C155 289, 136 298, 124 318" fill="none"/>
+    <path d="M323 286 C357 289, 376 298, 388 318" fill="none"/>
+
+    <!-- paws tossing fish -->
+    <g>
+      <circle cx="126" cy="318" r="16" fill="#ffcf7d"/>
+      <circle cx="386" cy="318" r="16" fill="#ffcf7d"/>
+      <path d="M117 309 L110 299" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M121 304 L121 292" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M126 302 L133 292" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M132 304 L139 296" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+
+      <path d="M377 309 L370 299" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M381 304 L381 292" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M386 302 L393 292" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+      <path d="M392 304 L399 296" fill="none" stroke="#ffcf7d" stroke-width="6"/>
+    </g>
+
+    <!-- head -->
+    <circle cx="256" cy="170" r="68" fill="#ffcf7d"/>
+    <path d="M210 126 L194 92 L228 112" fill="#ffcf7d"/>
+    <path d="M302 126 L318 92 L284 112" fill="#ffcf7d"/>
+
+    <!-- face -->
+    <ellipse cx="256" cy="183" rx="44" ry="34" fill="#fff7ea"/>
+    <circle cx="236" cy="165" r="8" fill="#2f2f2f" stroke="none"/>
+    <circle cx="276" cy="165" r="8" fill="#2f2f2f" stroke="none"/>
+    <path d="M248 176 Q256 182 264 176" fill="none"/>
+    <path d="M256 180 L256 188" fill="none"/>
+    <path d="M244 191 Q256 202 268 191" fill="none" stroke="#ff7aa5" stroke-width="4"/>
+    <path d="M223 176 Q210 168 199 174" fill="none"/>
+    <path d="M289 176 Q302 168 313 174" fill="none"/>
+
+    <!-- whiskers -->
+    <path d="M218 186 L190 181" fill="none"/>
+    <path d="M218 193 L190 193" fill="none"/>
+    <path d="M218 200 L191 206" fill="none"/>
+    <path d="M294 186 L322 181" fill="none"/>
+    <path d="M294 193 L322 193" fill="none"/>
+    <path d="M294 200 L321 206" fill="none"/>
+
+    <!-- stripes -->
+    <path d="M236 134 Q246 144 240 157" fill="none" stroke="#d89a3c"/>
+    <path d="M256 128 Q256 141 256 154" fill="none" stroke="#d89a3c"/>
+    <path d="M276 134 Q266 144 272 157" fill="none" stroke="#d89a3c"/>
+    <path d="M209 294 Q256 334 303 294" fill="none" stroke="#f0b55f" stroke-width="4"/>
+  </g>
+</svg>

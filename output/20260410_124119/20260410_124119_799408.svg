@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#efe3d1"/>
+    </linearGradient>
+    <linearGradient id="fishBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7ec8e3"/>
+      <stop offset="100%" stop-color="#3b88b8"/>
+    </linearGradient>
+    <linearGradient id="catFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c48a"/>
+      <stop offset="100%" stop-color="#d8924f"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe3bf"/>
+      <stop offset="100%" stop-color="#f7c98c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <ellipse cx="256" cy="448" rx="150" ry="26" fill="#d8c1a4" opacity="0.55"/>
+
+  <!-- juggling fish -->
+  <g transform="translate(256 170)">
+    <g transform="rotate(-18 -60 -120)">
+      <ellipse cx="-60" cy="-120" rx="28" ry="15" fill="url(#fishBody)"/>
+      <polygon points="-88,-120 -114,-136 -112,-120 -114,-104" fill="#2f6f97"/>
+      <circle cx="-47" cy="-124" r="3.5" fill="#173a4e"/>
+      <path d="M-68-112 C-58-104,-50-104,-44-112" fill="none" stroke="#e9f7ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(8 0 -155)">
+      <ellipse cx="0" cy="-155" rx="28" ry="15" fill="url(#fishBody)"/>
+      <polygon points="-28,-155 -54,-171 -52,-155 -54,-139" fill="#2f6f97"/>
+      <circle cx="13" cy="-159" r="3.5" fill="#173a4e"/>
+      <path d="M-8-147 C2-139,10-139,16-147" fill="none" stroke="#e9f7ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(20 65 -118)">
+      <ellipse cx="65" cy="-118" rx="28" ry="15" fill="url(#fishBody)"/>
+      <polygon points="37,-118 11,-134 13,-118 11,-102" fill="#2f6f97"/>
+      <circle cx="78" cy="-122" r="3.5" fill="#173a4e"/>
+      <path d="M57-110 C67-102,75-102,81-110" fill="none" stroke="#e9f7ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- cat -->
+  <g transform="translate(256 322)">
+    <!-- tail -->
+    <path d="M104 56 C146 44, 154 88, 124 102 C99 115, 91 96, 103 86"
+          fill="none" stroke="#d8924f" stroke-width="22" stroke-linecap="round"/>
+    <path d="M104 56 C146 44, 154 88, 124 102 C99 115, 91 96, 103 86"
+          fill="none" stroke="#f7c98c" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- body -->
+    <ellipse cx="0" cy="50" rx="92" ry="100" fill="url(#catFur)"/>
+    <ellipse cx="0" cy="68" rx="58" ry="68" fill="url(#belly)"/>
+
+    <!-- legs -->
+    <ellipse cx="-52" cy="126" rx="24" ry="42" fill="#d8924f"/>
+    <ellipse cx="52" cy="126" rx="24" ry="42" fill="#d8924f"/>
+    <ellipse cx="-36" cy="124" rx="14" ry="24" fill="#f7c98c" opacity="0.9"/>
+    <ellipse cx="36" cy="124" rx="14" ry="24" fill="#f7c98c" opacity="0.9"/>
+
+    <!-- paws up -->
+    <path d="M-58 12 C-84 -26,-96 -62,-84 -92" fill="none" stroke="#d8924f" stroke-width="20" stroke-linecap="round"/>
+    <path d="M58 12 C84 -26,96 -62,84 -92" fill="none" stroke="#d8924f" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="-85" cy="-94" r="18" fill="#d8924f"/>
+    <circle cx="85" cy="-94" r="18" fill="#d8924f"/>
+    <circle cx="-85" cy="-94" r="9" fill="#f7c98c" opacity="0.8"/>
+    <circle cx="85" cy="-94" r="9" fill="#f7c98c" opacity="0.8"/>
+
+    <!-- head -->
+    <circle cx="0" cy="-70" r="78" fill="url(#catFur)"/>
+    <path d="M-52 -121 L-78 -170 L-32 -140 Z" fill="url(#catFur)"/>
+    <path d="M52 -121 L78 -170 L32 -140 Z" fill="url(#catFur)"/>
+    <path d="M-44 -126 L-61 -160 L-28 -141 Z" fill="#f7c98c" opacity="0.85"/>
+    <path d="M44 -126 L61 -160 L28 -141 Z" fill="#f7c98c" opacity="0.85"/>
+
+    <!-- face -->
+    <ellipse cx="0" cy="-46" rx="44" ry="34" fill="#ffe7c8"/>
+    <ellipse cx="-24" cy="-70" rx="9" ry="12" fill="#2a1d16"/>
+    <ellipse cx="24" cy="-70" rx="9" ry="12" fill="#2a1d16"/>
+    <circle cx="-21" cy="-74" r="3" fill="#ffffff"/>
+    <circle cx="27" cy="-74" r="3" fill="#ffffff"/>
+    <path d="M0 -60 L-8 -52 L8 -52 Z" fill="#8a4d2a"/>
+    <path d="M0 -52 C-10 -45,-17 -40,-24 -40" fill="none" stroke="#8a4d2a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 -52 C10 -45,17 -40,24 -40" fill="none" stroke="#8a4d2a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-42 -54 H-78" stroke="#8a4d2a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-42 -48 H-76" stroke="#8a4d2a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M42 -54 H78" stroke="#8a4d2a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M42 -48 H76" stroke="#8a4d2a" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- little smile -->
+    <path d="M-10 -32 C0 -24,10 -24,20 -32" fill="none" stroke="#8a4d2a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- motion sparkles -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="126" cy="112" r="4"/>
+    <circle cx="392" cy="108" r="4"/>
+    <circle cx="256" cy="72" r="4"/>
+    <circle cx="214" cy="138" r="3"/>
+    <circle cx="298" cy="140" r="3"/>
+  </g>
+</svg>

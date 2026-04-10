@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .ol{stroke:#1f1f1f;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff4ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8dde3"/>
+      <stop offset="100%" stop-color="#bcc5cf"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a7adb4"/>
+      <stop offset="100%" stop-color="#8d949c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="430" cy="88" r="34" fill="#fff4a8" opacity="0.95"/>
+  <path d="M0 392 C90 368, 170 374, 244 388 C300 399, 365 401, 512 384 L512 512 L0 512 Z" fill="#dff0d7"/>
+  <path d="M0 374 C78 352, 158 358, 236 373 C300 386, 367 388, 512 372 L512 512 L0 512 Z" fill="url(#road)"/>
+  <path d="M0 404 C70 388, 159 394, 238 407 C314 419, 389 420, 512 404" fill="none" stroke="#a8b2bc" stroke-width="6" stroke-dasharray="18 14" opacity="0.9"/>
+
+  <!-- Suburban/woodland hints -->
+  <g opacity="0.95">
+    <rect x="54" y="250" width="48" height="78" rx="5" fill="#cfe4ef" class="ol"/>
+    <polygon points="48,250 78,224 108,250" fill="#9cc7de" class="ol"/>
+    <rect x="86" y="270" width="11" height="24" rx="2" fill="#7c5c3a"/>
+    <rect x="396" y="236" width="56" height="92" rx="6" fill="#d8eef6" class="ol"/>
+    <polygon points="389,236 424,205 459,236" fill="#8fc0d8" class="ol"/>
+    <rect x="422" y="272" width="12" height="24" rx="2" fill="#7c5c3a"/>
+    <g>
+      <rect x="22" y="286" width="16" height="48" rx="3" fill="#7c5c3a"/>
+      <circle cx="30" cy="282" r="22" fill="#6fb56a" class="ol"/>
+      <circle cx="17" cy="290" r="16" fill="#77be72" class="ol"/>
+      <circle cx="43" cy="290" r="16" fill="#77be72" class="ol"/>
+    </g>
+    <g>
+      <rect x="470" y="280" width="12" height="42" rx="3" fill="#7c5c3a"/>
+      <circle cx="476" cy="276" r="20" fill="#6fb56a" class="ol"/>
+      <circle cx="464" cy="284" r="14" fill="#77be72" class="ol"/>
+      <circle cx="489" cy="284" r="14" fill="#77be72" class="ol"/>
+    </g>
+  </g>
+
+  <!-- Motion lines -->
+  <g fill="none" class="ol" opacity="0.55">
+    <path d="M62 338 C88 332, 104 332, 128 338" />
+    <path d="M70 360 C96 354, 110 355, 136 361" />
+    <path d="M82 310 C100 306, 116 306, 132 311" />
+  </g>
+
+  <!-- Scooter -->
+  <g transform="translate(0,0)">
+    <g>
+      <circle cx="180" cy="380" r="29" fill="#ffffff" class="ol"/>
+      <circle cx="180" cy="380" r="10" fill="#d0d6de" class="ol"/>
+      <circle cx="362" cy="380" r="29" fill="#ffffff" class="ol"/>
+      <circle cx="362" cy="380" r="10" fill="#d0d6de" class="ol"/>
+      <path d="M192 372 L344 372" fill="none" stroke="#707883" stroke-width="14" stroke-linecap="round"/>
+      <path d="M193 372 L344 372" fill="none" stroke="#bfc7cf" stroke-width="8" stroke-linecap="round"/>
+      <path d="M275 372 L285 315" fill="none" stroke="#7b828b" stroke-width="12" stroke-linecap="round"/>
+      <path d="M285 315 L285 258" fill="none" stroke="#98a1aa" stroke-width="10" stroke-linecap="round"/>
+      <path d="M285 258 L322 258" fill="none" stroke="#7b828b" stroke-width="12" stroke-linecap="round"/>
+      <path d="M322 258 L322 267" fill="none" stroke="#7b828b" stroke-width="12" stroke-linecap="round"/>
+      <path d="M322 267 L347 267" fill="none" stroke="#7b828b" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="347" cy="267" r="9" fill="#c9d0d8" class="ol"/>
+      <path d="M246 376 L274 376" fill="none" stroke="#9098a3" stroke-width="10" stroke-linecap="round"/>
+      <rect x="247" y="362" width="42" height="18" rx="8" fill="#666f79" class="ol"/>
+      <path d="M178 364 C188 350, 198 350, 207 363" fill="none" stroke="#7b828b" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Opossum tail -->
+  <path d="M297 300
+           C334 292, 362 303, 369 328
+           C375 350, 358 367, 336 368
+           C309 370, 297 347, 313 331
+           C328 316, 361 315, 389 335
+           C417 355, 427 382, 415 401" 
+        fill="none" stroke="#7d838b" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M297 300
+           C334 292, 362 303, 369 328
+           C375 350, 358 367, 336 368
+           C309 370, 297 347, 313 331
+           C328 316, 361 315, 389 335
+           C417 355, 427 382, 415 401" 
+        fill="none" stroke="#1f1f1f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+
+  <!-- Opossum body -->
+  <g transform="translate(0,0)">
+    <!-- Shadow on deck -->
+    <ellipse cx="274" cy="351" rx="58" ry="18" fill="#7f8790" opacity="0.18"/>
+    <!-- body -->
+    <ellipse cx="258" cy="275" rx="84" ry="70" fill="url(#fur)" class="ol"/>
+    <ellipse cx="246" cy="262" rx="52" ry="40" fill="#bac0c7" opacity="0.55"/>
+    <!-- belly -->
+    <ellipse cx="250" cy="292" rx="42" ry="30" fill="#d4d7db" class="ol" opacity="0.9"/>
+    <!-- head -->
+    <ellipse cx="165" cy="246" rx="62" ry="52" fill="url(#fur)" class="ol"/>
+    <ellipse cx="151" cy="242" rx="42" ry="30" fill="#c5cacf" opacity="0.5"/>
+    <!-- ears -->
+    <g>
+      <circle cx="130" cy="196" r="18" fill="#9aa1a9" class="ol"/>
+      <circle cx="145" cy="200" r="16" fill="#9aa1a9" class="ol"/>
+      <circle cx="130" cy="198" r="9" fill="#f3c1cf" opacity="0.95"/>
+      <circle cx="145" cy="202" r="8" fill="#f3c1cf" opacity="0.95"/>
+    </g>
+    <!-- snout -->
+    <ellipse cx="118" cy="258" rx="36" ry="24" fill="#d8d1cf" class="ol"/>
+    <ellipse cx="98" cy="258" rx="18" ry="14" fill="#f0d9d6" class="ol"/>
+    <circle cx="95" cy="256" r="5" fill="#1f1f1f"/>
+    <!-- face -->
+    <circle cx="151" cy="236" r="7" fill="#1f1f1f"/>
+    <circle cx="175" cy="238" r="7" fill="#1f1f1f"/>
+    <circle cx="148" cy="233" r="2" fill="#ffffff"/>
+    <circle cx="172" cy="235" r="2" fill="#ffffff"/>
+    <circle cx="103" cy="261" r="4" fill="#1f1f1f"/>
+    <path d="M113 268 C126 278, 138 279, 147 273" fill="none" stroke="#1f1f1f" stroke-width="4" stroke-linecap="round"/>
+    <!-- pink nose -->
+    <ellipse cx="87" cy="258" rx="10" ry="8" fill="#ff8fb1" class="ol"/>
+    <!-- limbs -->
+    <g>
+      <path d="M220 306 C201 319, 195 334, 191 351" fill="none" stroke="#1f1f1f" stroke-width="10" stroke-linecap="round"/>
+      <path d="M222 307 C202 318, 198 334, 194 350" fill="none" stroke="#9aa1a9" stroke-width="6" stroke-linecap="round"/>
+      <path d="M286 298 C308 309, 322 323, 328 342" fill="none" stroke="#1f1f1f" stroke-width="10" stroke-linecap="round"/>
+      <path d="M286 298 C307 309, 320 323, 326 341" fill="none" stroke="#9aa1a9" stroke-width="6" stroke-linecap="round"/>
+      <path d="M214 330 C205 341, 200 353, 198 364" fill="none" stroke="#1f1f1f" stroke-width="10" stroke-linecap="round"/>
+      <path d="M215 329 C206 341, 202 352, 200 364" fill="none" stroke="#9aa1a9" stroke-width="6" stroke-linecap="round"/>
+      <path d="M272 333 C285 344, 297 353, 308 360" fill="none" stroke="#1f1f1f" stroke-width="10" stroke-linecap="round"/>
+      <path d="M271 333 C284 344, 296 352, 307 359" fill="none" stroke="#9aa1a9" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- paws -->
+    <g fill="#f2d2d8" class="ol">
+      <path d="M185 351 C176 351, 172 361, 179 366 C186 371, 194 365, 195 357 Z"/>
+      <path d="M328 342 C320 343, 318 352, 324 357 C331 363, 340 357, 340 349 Z"/>
+      <path d="M198 363 C189 363, 185 373, 192 378 C199 383, 208 377, 208 369 Z"/>
+      <path d="M307 359 C299 359, 296 369, 302 374 C309 380, 318 374, 318 366 Z"/>
+    </g>
+  </g>
+
+  <!-- tiny speed accents -->
+  <g fill="none" class="ol" opacity="0.7">
+    <path d="M108 225 C86 229, 74 236, 63 248" />
+    <path d="M104 205 C82 209, 70 216, 58 228" />
+  </g>
+</svg>

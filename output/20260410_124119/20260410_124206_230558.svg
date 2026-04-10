@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F7F8FC"/>
+  
+  <defs>
+    <style>
+      .outline{stroke:#2A2438;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+
+  <!-- motion lines -->
+  <path d="M170 176c-34 18-52 46-58 76" fill="none" class="outline" stroke="#6ED0FF" stroke-width="5" opacity="0.9"/>
+  <path d="M342 176c34 18 52 46 58 76" fill="none" class="outline" stroke="#6ED0FF" stroke-width="5" opacity="0.9"/>
+  <path d="M214 106c22-20 62-32 98-24" fill="none" class="outline" stroke="#6ED0FF" stroke-width="5" opacity="0.9"/>
+  <path d="M244 118c10-8 28-12 44-10" fill="none" class="outline" stroke="#6ED0FF" stroke-width="4" opacity="0.9"/>
+
+  <!-- fish left -->
+  <g transform="translate(126 268) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="36" ry="20" fill="#FF8FB1" class="outline"/>
+    <polygon points="36,0 58,-15 58,15" fill="#FF8FB1" class="outline"/>
+    <circle cx="-10" cy="-4" r="3.5" fill="#2A2438"/>
+    <path d="M-2 6c8 4 16 4 24 0" fill="none" class="outline" stroke="#FFD7E5" stroke-width="4"/>
+    <path d="M-20 -13c7 5 13 10 18 17" fill="none" class="outline" stroke="#FFD7E5" stroke-width="4"/>
+  </g>
+
+  <!-- fish top -->
+  <g transform="translate(256 118) rotate(-2)">
+    <ellipse cx="0" cy="0" rx="40" ry="23" fill="#FFD34D" class="outline"/>
+    <polygon points="40,0 66,-17 66,17" fill="#FFD34D" class="outline"/>
+    <circle cx="-11" cy="-5" r="3.8" fill="#2A2438"/>
+    <path d="M-1 7c10 5 19 5 28 0" fill="none" class="outline" stroke="#FFF2B3" stroke-width="4"/>
+    <path d="M-22 -14c8 6 15 11 21 19" fill="none" class="outline" stroke="#FFF2B3" stroke-width="4"/>
+  </g>
+
+  <!-- fish right -->
+  <g transform="translate(386 268) rotate(18)">
+    <ellipse cx="0" cy="0" rx="36" ry="20" fill="#7EE081" class="outline"/>
+    <polygon points="36,0 58,-15 58,15" fill="#7EE081" class="outline"/>
+    <circle cx="-10" cy="-4" r="3.5" fill="#2A2438"/>
+    <path d="M-2 6c8 4 16 4 24 0" fill="none" class="outline" stroke="#D8FFD8" stroke-width="4"/>
+    <path d="M-20 -13c7 5 13 10 18 17" fill="none" class="outline" stroke="#D8FFD8" stroke-width="4"/>
+  </g>
+
+  <!-- cat shadow -->
+  <ellipse cx="256" cy="410" rx="92" ry="24" fill="#E4E8F2"/>
+
+  <!-- cat body -->
+  <g>
+    <!-- tail -->
+    <path d="M330 364c28 10 36 34 14 52-17 14-44 10-53-8" fill="none" class="outline" stroke="#F5B14C" stroke-width="16"/>
+    <path d="M330 364c28 10 36 34 14 52-17 14-44 10-53-8" fill="none" class="outline" stroke="#2A2438" stroke-width="6"/>
+    
+    <!-- body -->
+    <ellipse cx="256" cy="338" rx="88" ry="100" fill="#F5B14C" class="outline"/>
+    <ellipse cx="256" cy="355" rx="58" ry="68" fill="#FFF4E6" class="outline"/>
+
+    <!-- legs -->
+    <path d="M210 405c-8 18-7 34 4 44" fill="none" class="outline" stroke="#F5B14C" stroke-width="18"/>
+    <path d="M302 405c8 18 7 34-4 44" fill="none" class="outline" stroke="#F5B14C" stroke-width="18"/>
+    <path d="M200 447h28" fill="none" class="outline" stroke="#2A2438" stroke-width="6"/>
+    <path d="M284 447h28" fill="none" class="outline" stroke="#2A2438" stroke-width="6"/>
+
+    <!-- arms up -->
+    <path d="M198 300c-34-14-56-16-76-8" fill="none" class="outline" stroke="#F5B14C" stroke-width="18"/>
+    <path d="M314 300c34-14 56-16 76-8" fill="none" class="outline" stroke="#F5B14C" stroke-width="18"/>
+    <path d="M198 300c-34-14-56-16-76-8" fill="none" class="outline" stroke="#2A2438" stroke-width="6"/>
+    <path d="M314 300c34-14 56-16 76-8" fill="none" class="outline" stroke="#2A2438" stroke-width="6"/>
+
+    <!-- paws -->
+    <circle cx="120" cy="294" r="14" fill="#F5B14C" class="outline"/>
+    <circle cx="392" cy="294" r="14" fill="#F5B14C" class="outline"/>
+    <path d="M113 294h14" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M385 294h14" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+
+    <!-- head -->
+    <circle cx="256" cy="190" r="90" fill="#F5B14C" class="outline"/>
+    <!-- ears -->
+    <path d="M186 140l-22-52 48 24z" fill="#F5B14C" class="outline"/>
+    <path d="M326 140l22-52-48 24z" fill="#F5B14C" class="outline"/>
+    <path d="M194 137l-12-28 27 13z" fill="#FFB6C6" opacity="0.95"/>
+    <path d="M318 137l12-28-27 13z" fill="#FFB6C6" opacity="0.95"/>
+
+    <!-- face -->
+    <ellipse cx="228" cy="182" rx="13" ry="16" fill="#FFFFFF" class="outline"/>
+    <ellipse cx="284" cy="182" rx="13" ry="16" fill="#FFFFFF" class="outline"/>
+    <circle cx="232" cy="186" r="5.5" fill="#2A2438"/>
+    <circle cx="288" cy="186" r="5.5" fill="#2A2438"/>
+    <circle cx="234" cy="182" r="1.8" fill="#FFFFFF"/>
+    <circle cx="290" cy="182" r="1.8" fill="#FFFFFF"/>
+    <path d="M246 202c6-5 14-5 20 0" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M256 207c-7 10-18 14-28 13" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M256 207c7 10 18 14 28 13" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M243 223c8 8 18 12 13 12s5-4 13-12" fill="none" class="outline" stroke="#FF8FA3" stroke-width="5"/>
+    <path d="M188 203c-18 0-32 6-46 16" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M188 215c-17 3-31 12-44 24" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M324 203c18 0 32 6 46 16" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+    <path d="M324 215c17 3 31 12 44 24" fill="none" class="outline" stroke="#2A2438" stroke-width="4"/>
+  </g>
+</svg>

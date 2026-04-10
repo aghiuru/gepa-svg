@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#e7f2ff"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff2d8"/>
+      <stop offset="100%" stop-color="#bfe3b1"/>
+    </linearGradient>
+    <linearGradient id="scooterBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e3a4a"/>
+      <stop offset="100%" stop-color="#121821"/>
+    </linearGradient>
+    <radialGradient id="headGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d9e4f0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <ellipse cx="256" cy="415" rx="225" ry="56" fill="url(#ground)"/>
+  <path d="M40 404 C120 380, 190 392, 256 404 C330 418, 400 420, 472 402" fill="none" stroke="#9dcf8f" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Scooter -->
+  <g transform="translate(332 145)">
+    <path d="M10 0 L10 183" stroke="url(#scooterBody)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M10 18 C40 15, 54 27, 68 46" fill="none" stroke="url(#scooterBody)" stroke-width="14" stroke-linecap="round"/>
+    <rect x="-18" y="171" width="76" height="14" rx="7" fill="#1d2531"/>
+    <circle cx="0" cy="203" r="24" fill="#222a36"/>
+    <circle cx="0" cy="203" r="10" fill="#8ea0b5"/>
+    <circle cx="-10" cy="203" r="3" fill="#f4f7fb"/>
+    <circle cx="0" cy="203" r="17" fill="none" stroke="#0f141c" stroke-width="4"/>
+    <rect x="50" y="34" width="20" height="30" rx="8" fill="#f05a4f"/>
+    <circle cx="60" cy="29" r="7" fill="#ffd24d"/>
+    <circle cx="60" cy="29" r="3" fill="#fff3b0"/>
+  </g>
+
+  <!-- Opossum -->
+  <g transform="translate(95 120)">
+    <!-- tail -->
+    <path d="M93 256 C44 250, 34 205, 64 187 C92 170, 122 183, 136 202"
+          fill="none" stroke="#d7d1cf" stroke-width="18" stroke-linecap="round"/>
+    <path d="M93 256 C44 250, 34 205, 64 187 C92 170, 122 183, 136 202"
+          fill="none" stroke="#b8b1af" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+    <!-- body -->
+    <ellipse cx="186" cy="214" rx="96" ry="70" fill="#b7b0ae"/>
+    <ellipse cx="178" cy="206" rx="74" ry="52" fill="#d7d2d0" opacity="0.95"/>
+    <!-- legs -->
+    <path d="M143 260 C132 286, 132 303, 145 318" fill="none" stroke="#98908e" stroke-width="16" stroke-linecap="round"/>
+    <path d="M199 262 C202 289, 214 302, 232 314" fill="none" stroke="#98908e" stroke-width="16" stroke-linecap="round"/>
+    <path d="M236 253 C257 273, 273 286, 292 291" fill="none" stroke="#98908e" stroke-width="16" stroke-linecap="round"/>
+    <path d="M122 247 C108 270, 99 286, 93 303" fill="none" stroke="#98908e" stroke-width="16" stroke-linecap="round"/>
+    <!-- head -->
+    <g transform="translate(205 138)">
+      <ellipse cx="0" cy="0" rx="62" ry="54" fill="url(#headGlow)"/>
+      <ellipse cx="-9" cy="-1" rx="47" ry="38" fill="#f1eeee"/>
+      <ellipse cx="-19" cy="7" rx="30" ry="24" fill="#d9d4d2"/>
+      <!-- ears -->
+      <ellipse cx="-38" cy="-36" rx="15" ry="22" fill="#bbb3b1"/>
+      <ellipse cx="19" cy="-38" rx="15" ry="22" fill="#bbb3b1"/>
+      <ellipse cx="-38" cy="-36" rx="8" ry="14" fill="#efc0d3" opacity="0.75"/>
+      <ellipse cx="19" cy="-38" rx="8" ry="14" fill="#efc0d3" opacity="0.75"/>
+      <!-- face mask -->
+      <ellipse cx="-5" cy="5" rx="36" ry="26" fill="#5a5a63" opacity="0.92"/>
+      <ellipse cx="-22" cy="5" rx="12" ry="10" fill="#ffffff" opacity="0.9"/>
+      <ellipse cx="9" cy="5" rx="12" ry="10" fill="#ffffff" opacity="0.9"/>
+      <circle cx="-22" cy="5" r="4" fill="#1d1f24"/>
+      <circle cx="9" cy="5" r="4" fill="#1d1f24"/>
+      <ellipse cx="-6" cy="21" rx="8" ry="6" fill="#f08f7e"/>
+      <path d="M-13 27 C-6 32, 1 32, 8 27" fill="none" stroke="#3b3b42" stroke-width="3" stroke-linecap="round"/>
+      <!-- smile -->
+      <path d="M-18 33 C-7 43, 8 43, 19 34" fill="none" stroke="#3b3b42" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- arm holding scooter -->
+    <path d="M243 214 C276 196, 295 175, 314 151" fill="none" stroke="#9a928f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M231 226 C263 221, 286 212, 304 197" fill="none" stroke="#9a928f" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="308" cy="152" r="9" fill="#9a928f"/>
+    <circle cx="304" cy="197" r="9" fill="#9a928f"/>
+    <!-- little motion lines -->
+    <path d="M318 285 C336 281, 347 273, 355 260" fill="none" stroke="#7fb86d" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    <path d="M327 300 C348 297, 361 289, 370 274" fill="none" stroke="#7fb86d" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Front wheel under scooter -->
+  <circle cx="420" cy="351" r="24" fill="#222a36"/>
+  <circle cx="420" cy="351" r="10" fill="#8ea0b5"/>
+  <circle cx="420" cy="351" r="17" fill="none" stroke="#0f141c" stroke-width="4"/>
+
+  <!-- Shadow -->
+  <ellipse cx="292" cy="401" rx="145" ry="26" fill="#7ca86f" opacity="0.25"/>
+</svg>
