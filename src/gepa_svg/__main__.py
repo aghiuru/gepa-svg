@@ -9,10 +9,11 @@ sys.stdout.reconfigure(line_buffering=True)  # type: ignore[attr-defined]
 from datetime import datetime
 from pathlib import Path
 
-import gepa
+import dspy
+from dspy.teleprompt import GEPA
 
-from gepa_svg.adapter import SVGOptimiserAdapter
-from gepa_svg.prompts import REFLECTION_PROMPT_TEMPLATE, OptimiseConfig
+from gepa_svg.evaluate import SVGEvaluator, svg_metric
+from gepa_svg.prompts import OptimiseConfig
 from gepa_svg.lm_setup import configure
 from gepa_svg.summary import write_summary
 
@@ -21,38 +22,47 @@ def optimise(description: str, config: OptimiseConfig | None = None) -> None:
     if config is None:
         config = OptimiseConfig()
 
-    generation_lm, scoring_lm, reflection_model = configure()
+    generation_lm, scoring_lm, reflection_lm = configure()
     print(f"Generation model : {generation_lm.model}")
     print(f"Scoring model    : {scoring_lm.model}")
-    print(f"Reflection model : {reflection_model}")
+    print(f"Reflection model : {reflection_lm.model}")
     print(f"Description      : {description}\n")
 
-    dataset = [None] * config.n_evals_per_candidate
     output_dir = Path("output") / datetime.now().strftime("%Y%m%d_%H%M%S")
 
-    result = gepa.optimize(
-        seed_candidate={"prompt": description},
-        trainset=dataset,
-        valset=dataset,
-        adapter=SVGOptimiserAdapter(description=description, output_dir=output_dir, generation_lm=generation_lm, scoring_lm=scoring_lm),
-        reflection_lm=reflection_model,
+    student = SVGEvaluator(output_dir=output_dir, scoring_lm=scoring_lm)
+
+    example = dspy.Example(description=description).with_inputs("description")
+    trainset = [example] * config.n_evals_per_candidate
+    valset   = [example] * config.n_evals_per_candidate
+
+    gepa = GEPA(
+        metric=svg_metric,
         max_metric_calls=config.max_metric_calls,
+        reflection_lm=reflection_lm,
         reflection_minibatch_size=config.reflection_minibatch_size,
         candidate_selection_strategy=config.candidate_selection_strategy,
-        display_progress_bar=True,
-        cache_evaluation=True,
-        reflection_prompt_template=REFLECTION_PROMPT_TEMPLATE,
+        track_stats=True,
+        perfect_score=1.0,
+        failure_score=0.0,
     )
+    optimised = gepa.compile(student, trainset=trainset, valset=valset)
 
-    best = result.best_candidate
-    best_score = result.val_aggregate_scores[result.best_idx]
+    dr = optimised.detailed_results
+    best_score = dr.val_aggregate_scores[dr.best_idx]
+    best_instructions = optimised.generator.predict.signature.instructions
+
     summary_path, best_log = write_summary(
-        output_dir, description, generation_lm.model, result,
-        scoring_model=scoring_lm.model, reflection_model=reflection_model,
+        output_dir=output_dir,
+        description=description,
+        generation_model=generation_lm.model,
+        scoring_model=scoring_lm.model,
+        reflection_model=reflection_lm.model,
+        optimised=optimised,
     )
 
     print("\n" + "=" * 60)
-    print(f"Best prompt:\n  {best['prompt']}")
+    print(f"Best instructions:\n  {best_instructions}")
     print(f"Best score : {best_score:.2f} (normalised 0–1)")
     if best_log:
         print(f"Best run ID: {best_log.id}", flush=True)

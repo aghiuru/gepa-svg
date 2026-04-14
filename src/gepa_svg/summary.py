@@ -1,4 +1,4 @@
-"""summary.py — Write a Markdown summary of a GEPA optimisation run."""
+"""summary.py — Write a Markdown summary of a dspy.GEPA optimisation run."""
 
 from __future__ import annotations
 
@@ -7,6 +7,8 @@ from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Optional, Union
+
+import dspy
 
 
 @dataclass
@@ -32,29 +34,32 @@ def _load_logs(output_dir: Path) -> list[LogEntry]:
     return entries
 
 
+def _instructions(module: dspy.Module) -> str:
+    """Extract the evolved GenerateSVG instructions from an SVGEvaluator module."""
+    return module.generator.predict.signature.instructions
+
+
 def write_summary(
     output_dir: Path,
     description: str,
-    model: str,
-    result,
-    reflection_model: str = "",
-    scoring_model: str = "",
+    generation_model: str,
+    scoring_model: str,
+    reflection_model: str,
+    optimised: dspy.Module,
 ) -> tuple[Path, Union[LogEntry, None]]:
-    best = result.best_candidate
-    best_score = result.val_aggregate_scores[result.best_idx]
-    all_candidates = result.candidates
-    all_scores = result.val_aggregate_scores
+    dr = optimised.detailed_results
+    best_score = dr.val_aggregate_scores[dr.best_idx]
+    best_instructions = _instructions(dr.candidates[dr.best_idx])
 
     logs = _load_logs(output_dir)
-
     best_log = max(
-        (e for e in logs if e.prompt == best["prompt"] and e.score is not None),
+        (e for e in logs if e.score is not None),
         key=lambda e: e.score,
         default=None,
     )
 
     ranked = sorted(
-        zip(all_candidates, all_scores),
+        zip(dr.candidates, dr.val_aggregate_scores),
         key=lambda x: x[1],
         reverse=True,
     )
@@ -63,12 +68,12 @@ def write_summary(
         f"# Optimisation Run — {output_dir.name}",
         "",
         f"**Description:** {description}  ",
-        f"**Generation model:** {model}  ",
-        f"**Scoring model:** {scoring_model or model}  ",
-        f"**Reflection model:** {reflection_model or model}  ",
+        f"**Generation model:** {generation_model}  ",
+        f"**Scoring model:** {scoring_model}  ",
+        f"**Reflection model:** {reflection_model}  ",
         f"**Date:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}  ",
-        f"**Total candidates evaluated:** {len(all_candidates)}  ",
-        f"**Total scoring calls:** {result.total_metric_calls}  ",
+        f"**Total candidates evaluated:** {len(dr.candidates)}  ",
+        f"**Total scoring calls:** {dr.total_metric_calls}  ",
         "",
         "---",
         "",
@@ -77,7 +82,7 @@ def write_summary(
         f"**Score:** {best_score:.2f} / 1.00  ",
         "",
         "```",
-        best["prompt"],
+        best_instructions,
         "```",
         "",
     ]
@@ -95,12 +100,12 @@ def write_summary(
         "",
         "## All Candidates (ranked)",
         "",
-        "| Rank | Score | Prompt |",
-        "|------|-------|--------|",
+        "| Rank | Score | Instructions |",
+        "|------|-------|--------------|",
     ]
 
-    for rank, (candidate, score) in enumerate(ranked, 1):
-        preview = candidate["prompt"].replace("\n", " ")
+    for rank, (module, score) in enumerate(ranked, 1):
+        preview = _instructions(module).replace("\n", " ")
         if len(preview) > 120:
             preview = preview[:120] + "…"
         lines.append(f"| {rank} | {score:.2f} | {preview} |")
