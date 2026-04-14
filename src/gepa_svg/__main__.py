@@ -13,7 +13,7 @@ import dspy
 from dspy.teleprompt import GEPA
 
 from gepa_svg.evaluate import SVGEvaluator, svg_metric
-from gepa_svg.prompts import OptimiseConfig
+from gepa_svg.config import OptimiseConfig
 from gepa_svg.lm_setup import configure
 from gepa_svg.summary import write_summary
 

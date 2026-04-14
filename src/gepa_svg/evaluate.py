@@ -28,8 +28,8 @@ import dspy
 from dspy import Example, Prediction
 from dspy.teleprompt.gepa.gepa_utils import ScoreWithFeedback
 
-from gepa_svg.svg_generator import SVGGenerator
-from gepa_svg.svg_scorer import SVGScorer
+from gepa_svg.generator import SVGGenerator
+from gepa_svg.scorer import SVGScorer
 
 
 class SVGEvaluator(dspy.Module):
